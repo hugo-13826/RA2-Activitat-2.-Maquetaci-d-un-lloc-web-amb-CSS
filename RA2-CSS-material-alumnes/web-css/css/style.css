@@ -1,0 +1,99 @@
+/* =========================================================
+   Rutes Verdes — Full d'estils
+   Alumne/a: ______Hugo EScobar Freijeiro________________
+
+   Reprodueix el disseny de la carpeta "referencia" només amb CSS.
+   La captura "cotes" indica les mides de cada caixa.
+   No modifiquis l'estructura de index.html.
+   ========================================================= */
+body {
+  margin: 0;
+  font-family: Arial, Helvetica, sans-serif;
+  color: #333333;
+  background-color: #f2f2f2;
+}
+
+
+* { box-sizing: border-box; }
+img { max-width: 100%; display: block; }
+
+/*  Capçalera ... Flexbox (logo a l'esquerra, menú a la dreta)
+                  alçada 80px, padding 0 40px, fons blanc*/
+
+.capcalera {
+  height: 80px;
+  padding: 0 40px;
+  background-color: #ffffff;
+  display: flex;
+  justify-content: space-between;   /* un a cada extrem */
+  align-items: center;
+
+}
+
+/* Logo ........ 24px, negreta, verd
+   Menú ........ Flexbox, gap 20px */
+
+.logo { font-size: 24px; font-weight: bold; color: #2f6b47; }
+
+.menu { display: flex; gap: 20px; }
+/* enllaços: padding 10px 20px, radi 5px, sense subratllat
+             en passar el ratolí (:hover): fons verd i text blanc*/
+.menu a {
+  padding: 10px 20px;
+  border-radius: 5px;
+  color: #333333;
+  text-decoration: none;
+}
+
+.menu a:hover { background-color: #2f6b47; color: #ffffff; }
+
+/*Banner ...... fons verd, text blanc i centrat, padding 60px 20px
+                h1 40px, p 20px */
+.banner {
+  padding: 60px 20px;
+  background-color: #2f6b47;
+  color: #ffffff;
+  text-align: center;
+}
+.banner h1 { margin: 0 0 10px; font-size: 40px; }
+.banner p  { margin: 0; font-size: 20px; }
+
+/*  Contingut ... amplada màxima 1000px, centrat, padding 40px 20px
+                  h2 30px, centrat*/
+.contingut {
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 40px 20px;
+}
+.contingut h2 { margin: 0 0 30px; font-size: 30px; text-align: center; }
+/*  Targetes .... Grid: 3 columnes 1fr, gap 30px*/
+
+.targetes { display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 30px;
+}
+
+/* Targeta ..... fons blanc, padding 20px, vora 1px #cccccc, radi 10px
+                 imatge amb radi 10px, h3 22px verd*/
+
+.targeta {
+  padding: 20px;
+  border: 1px solid #cccccc;
+  border-radius: 10px;
+  background-color: #ffffff;
+}
+.targeta img { border-radius: 10px; }
+.targeta h3  { margin: 15px 0 10px; font-size: 22px; color: #2f6b47; }
+.targeta p   { margin: 0; }
+
+/*   Peu ......... Flexbox (un text a cada costat), padding 20px 40px,
+                   fons #333333, text blanc*/
+
+.peu {
+  display: flex;
+  justify-content: space-between;
+  padding: 20px 40px;
+  background-color: #333333;
+  color: #ffffff;
+}
+.peu p { margin: 0; }
